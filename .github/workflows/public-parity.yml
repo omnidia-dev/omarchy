@@ -38,7 +38,7 @@ jobs:
             .github/workflows/public-parity.yml .github/workflows/upstream-quattro-sync.yml
           python3 test/upstream-sync-protocol-test
       - name: Install pinned Rust toolchain
-        run: rustup toolchain install 1.95.0 --profile minimal --component rustfmt --component clippy
+        run: rustup toolchain install 1.100.1 --profile minimal --component rustfmt --component clippy
       - name: Fetch canonical Quattro
         run: |
           git remote add upstream https://github.com/omacom/omarchy.git

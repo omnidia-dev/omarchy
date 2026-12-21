@@ -63,7 +63,7 @@ jobs:
             "tree_sha=$tree_sha" >>"$GITHUB_OUTPUT"
       - name: Install pinned Rust toolchain
         if: steps.candidate.outputs.changed == 'true'
-        run: rustup toolchain install 1.95.0 --profile minimal --component rustfmt --component clippy
+        run: rustup toolchain install 1.100.1 --profile minimal --component rustfmt --component clippy
       - name: Run candidate parity without write credentials
         if: steps.candidate.outputs.changed == 'true'
         env:
